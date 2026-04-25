@@ -1,0 +1,16 @@
+{
+  "name": "Medieco",
+  "short_name": "Medieco",
+  "description": "Your Health Ecosystem",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#1fb6a6",
+  "icons": [
+    {
+      "src": "/medieco-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

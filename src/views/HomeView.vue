@@ -59,11 +59,35 @@
           <small>AI insights</small>
         </button>
 
-        <button class="quick-card orange">
+        <button class="quick-card blue" @click="router.push('/records')">
+          <span>📄</span>
+          <strong>Records</strong>
+          <small>Visit history</small>
+        </button>
+
+        <button class="quick-card orange" @click="router.push('/marketplace')">
           <span>🛍️</span>
           <strong>Marketplace</strong>
-          <small>Coming soon</small>
+          <small>Packages</small>
         </button>
+
+        <button class="quick-card purple" @click="router.push('/clinics')">
+          <span>🏥</span>
+          <strong>Clinics</strong>
+          <small>Partner clinics</small>
+        </button>
+
+        <button class="quick-card purple" @click="router.push('/corporate')">
+        <span>🏢</span>
+        <strong>Corporate</strong>
+        <small>Benefits</small>
+        </button>
+
+         <button class="quick-card green" @click="router.push('/notifications')">
+      <span>🔔</span>
+      <strong>Alerts</strong>
+      <small>Reminders</small>
+    </button>
       </section>
 
       <section class="snapshot">
@@ -92,8 +116,8 @@
     <nav class="bottom-nav">
       <button class="active">Home</button>
       <button @click="router.push('/booking')">Booking</button>
-      <button @click="router.push('/analytics')">Records</button>
-      <button @click="router.push('/period-box')">Shop</button>
+      <button @click="router.push('/records')">Records</button>
+      <button @click="router.push('/profile')">Profile</button>
     </nav>
   </div>
 </template>
@@ -153,7 +177,7 @@ const family = [
 }
 
 .logo {
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.2);
   padding: 9px 12px;
   border-radius: 999px;
   font-weight: 800;
@@ -165,7 +189,7 @@ const family = [
   background: white;
   border-radius: 24px;
   padding: 16px;
-  box-shadow: 0 10px 26px rgba(15,23,42,0.08);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
   margin-bottom: 16px;
 }
 
@@ -261,7 +285,7 @@ const family = [
   padding: 16px;
   text-align: left;
   min-height: 118px;
-  box-shadow: 0 8px 20px rgba(15,23,42,0.06);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
 }
 
 .quick-card span {
@@ -292,6 +316,10 @@ const family = [
 
 .orange {
   background: #fff7ed;
+}
+
+.purple {
+  background: #f5f3ff;
 }
 
 .snapshot-grid {
